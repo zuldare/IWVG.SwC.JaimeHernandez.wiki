@@ -2,6 +2,10 @@
 * #### Nombre a la manera anglosajona
      Se quiere añadir un método que nos devuelva el nombre ordenado a la manera anglosajona, esto es, primero el apellido y luego el nombre.
 
+### Clase _Point_
+* #### Mover un punto
+     Se quiere añadir un método que permita cambiar los valores de la coordenada de un punto.
+
 ### Clase _DecimalCollection_
 * #### Calcular la media 
      Se quiere añadir un método que nos devuelva la media de una colección de decimales, para calcularla, basta con sumar todos los elementos de la colección y dividir entre el número de los mismos.
